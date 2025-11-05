@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Date Object Example</title>
+</head>
+<body>
+  <script>
+    let now = new Date();
+
+
+    
+    document.write("1. toString(): " + now.toString() + "<br>");
+
+    document.write("2. toDateString(): " + now.toDateString() + "<br>");
+
+    document.write("3. toTimeString(): " + now.toTimeString() + "<br>");
+
+    document.write("4. getFullYear(): " + now.getFullYear() + "<br>");
+
+    document.write("5. getMonth(): " + now.getMonth() + " (0=Jan, 11=Dec)<br>");
+
+    document.write("6. getDate(): " + now.getDate() + "<br>");
+
+    document.write("7. getDay(): " + now.getDay() + " (0=Sunday)<br>");
+
+    document.write("8. getHours(): " + now.getHours() + "<br>");
+
+    document.write("9. getMinutes(): " + now.getMinutes() + "<br>");
+
+    document.write("10. getSeconds(): " + now.getSeconds() + "<br>");
+
+    document.write("11. getMilliseconds(): " + now.getMilliseconds() + "<br>");
+
+    document.write("12. getTime(): " + now.getTime() + "<br>");
+
+    now.setFullYear(2030);
+    document.write("13. setFullYear(2030): " + now.toDateString() + "<br>");
+
+    now.setMonth(11);
+    document.write("14. setMonth(11): " + now.toDateString() + "<br>");
+
+    now.setDate(25);
+    document.write("15. setDate(25): " + now.toDateString() + "<br>");
+  </script>
+</body>
+</html>

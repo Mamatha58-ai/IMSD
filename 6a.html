@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <script>
+         
+            function login(){
+                var use = document.getElementById("user").value;
+                var pas = document.getElementById("pass").value;
+                if(use == "Aditya" && pas == 12345){
+                    document.write("login successful!");
+                }
+                else{
+                    document.write("user name is wrong");
+                }
+            }
+        </script>
+    </head>
+    <body>
+       
+       <!--
+          function display(){
+                
+                var num1 = parseInt(document.getElementById("a").value);
+                var num2 = parseInt(document.getElementById("b").value);
+                
+                document.write("sum oftwo numbers is",num1+num2);
+            } 
+         number1 :<input type="number" id = "a">
+        number2 :<input type="number" id = "b">
+         <input type="button" value="click me" onclick="display()">-->
+         username:<input type="text" id = "user">
+         password :<input type="password" id ="pass">
+         <input type="button" value = "check" onclick="login();">
+    </body>
+</html>

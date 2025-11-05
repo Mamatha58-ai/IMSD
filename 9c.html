@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <script>
+            function login(){
+              var user = document.getElementById("user").value;
+              var phone = document.getElementById("phone").value;
+              var mail = document.getElementById("mail").value;
+             var validname = (user.length > 6 && /^[A-Za-z]/.test(user));
+             var number = (phone.length == 10 && /^[0-9]{10}$/.test(phone));
+             var validmail = (mail.includes("@") && mail.includes("."));
+             if(validname && number && validmail){
+             window.location.href = "1a.html";
+             }
+             else{
+               document.write("invalid login");
+             }
+            }
+        </script>
+    </head>
+    <body>
+        username:<input type="text" id="user"/>
+         phone no:<input type="number" id="phone"/>
+        Email:<input type="text" id="mail"/>
+        <input type="button" value = "check" onclick="login();">
+    </body>
+</html>

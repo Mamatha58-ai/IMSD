@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RegExp Object Example</title>
+</head>
+<body>
+  <script>
+    let pattern = /hello/gi;
+    let str = "JavaScript is powerful. I like JAVA and javascript.";
+
+    document.write("1. source: " + pattern.source + "<br>");
+
+    document.write("2. global: " + pattern.global + "<br>");
+
+    document.write("3. ignoreCase: " + pattern.ignoreCase + "<br>");
+
+    document.write("4. multiline: " + pattern.multiline + "<br>");
+
+    document.write("5. lastIndex (before exec): " + pattern.lastIndex + "<br>");
+
+    document.write("6. test('JavaScript'): " + pattern.test("JavaScript") + "<br>");
+
+    document.write("7. lastIndex (after test): " + pattern.lastIndex + "<br>");
+    document.write("8. exec(str): " + pattern.exec(str) + "<br>");
+    document.write("9. str.match(pattern): " + str.match(pattern) + "<br>");
+    document.write("10. str.search(pattern): " + str.search(pattern) + "<br>");
+    document.write("11. str.replace(pattern,'JS'): " + str.replace(pattern, "JS") + "<br>");
+    document.write("12. str.split(/\\s/): " + str.split(/\s/) + "<br>");
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <script>
+    
+    let age = prompt(" age: ");
+    console.log("prompt(): " + age);
+
+    function getInput() {
+      let name = document.getElementById("nameInput").value;
+      if(age>18){
+      document.getElementById("output").innerText =   name + " eligible";
+      }
+      else{
+        document.getElementById("output".innerText ) = name + " not eligible";
+      }
+    }
+  </script>
+</head>
+<body>
+  <input type="text" id="nameInput" placeholder="Enter  name">
+  <button onclick="getInput()">Submit</button>
+  <p id="output"></p>
+
+ 
+</body>
+</html>

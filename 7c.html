@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Array Properties and Methods in JavaScript</h2>
+  <script>
+    let arr = [10, 20, 30, 40, 50];
+    document.write(arr + "<br>");
+
+  
+    document.write("1. Length: " + arr.length + "<br>");
+    
+    arr.push(60);
+    document.write("2. After push(60): " + arr + "<br>");
+
+    
+    arr.pop();
+    document.write("3. After pop(): " + arr + "<br>");
+
+   
+    arr.unshift(5);
+    document.write("4. After unshift(5): " + arr + "<br>");
+
+    arr.shift();
+    document.write("5. After shift(): " + arr + "<br>");
+
+   
+    let arr2 = [70, 80];
+    let newArr = arr.concat(arr2);
+    document.write("6. After concat([70,80]): " + newArr + "<br>");
+
+   
+    document.write("7. Join with '-': " + arr.join("-") + "<br>");
+
+  
+    document.write("8. slice(1,3): " + arr.slice(1, 3) + "<br>");
+
+  
+    arr.splice(2, 1, 99);
+    document.write("9. After splice(2,1,99): " + arr + "<br>");
+
+   
+    document.write("10. Index of 30: " + arr.indexOf(30) + "<br>");
+
+   
+    document.write("11. Includes 99? " + arr.includes(99) + "<br>");
+
+    
+    document.write("12. forEach output:<br>");
+    arr.forEach((val, i) => {
+      document.write("Index " + i + ": " + val + "<br>");
+    });
+
+  
+    let mapped = arr.map(x => x * 2);
+    document.write("13. map(x*2): " + mapped + "<br>");
+
+  
+    let filtered = arr.filter(x => x > 25);
+    document.write("14. filter(x > 25): " + filtered + "<br>");
+
+ 
+    let sum = arr.reduce((acc, val) => acc + val, 0);
+    document.write("15. reduce(sum): " + sum + "<br>");
+  </script>
+</body>
+</html>
